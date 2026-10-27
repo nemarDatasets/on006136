@@ -2,7 +2,7 @@
   "Name": "OWM-Dataset",
   "BIDSVersion": "1.10.0",
   "HEDVersion": "8.2.0",
-  "DatasetLinks": "",
+  "DatasetLinks": {},
   "License": "CC0",
   "Authors": [
     "Vladimir Omelyusik",
