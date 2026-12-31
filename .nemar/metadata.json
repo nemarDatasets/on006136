@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "OWM-Dataset",
-  "description": "This dataset contains processed intracranial EEG recordings from frontal (middle frontal gyrus) and temporal (middle temporal gyrus) areas of 13 epilepsy patients performing a load-3 object working memory task. Trials are 6498 ms long (fixation, encoding, and delay periods) and include only those retained after artifact rejection. Per-subject trial indexes and behavioral performance tables are provided as source data.",
-  "methods_description": "Intracranial EEG was recorded from epilepsy patients during an object working memory task with 1000 ms fixation, 1500 ms encoding, and 3998 ms delay. Data were preprocessed with artifact rejection, and trials per channel were concatenated and zero-padded into EDF format.",
+  "description": "This dataset contains processed intracranial EEG (local field potential) recordings from frontal (left and right middle frontal gyrus) and temporal (left and right middle temporal gyrus) areas of 13 epilepsy patients performing a load-3 object working memory task. Trials are 6498 ms long, covering fixation, encoding and delay periods, and only trials retained after artifact rejection are included. Per-subject trial indexes and task performance are provided in sourcedata.",
+  "methods_description": "Intracranial EEG was recorded from epilepsy patients during an object working memory task. Each trial comprised 1000 ms fixation, 1500 ms encoding and 3998 ms delay. Trials were artifact-rejected, concatenated per channel into a single array, and stored in EDF format with zero padding.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -34,7 +34,13 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "working memory"
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+    },
+    {
+      "term": "local field potential"
     },
     {
       "term": "Epilepsy",
@@ -43,9 +49,6 @@
     },
     {
       "term": "frontotemporal bursting"
-    },
-    {
-      "term": "local field potential"
     }
   ],
   "related_identifiers": [
@@ -75,7 +78,7 @@
       "funder_name": "K12 grant from the Neurosurgery Career Development Award, parent award from the NINDS as well as a Neurosurgery Research Education Fund award"
     },
     {
-      "funder_name": "NINDS",
+      "funder_name": "NIH/NINDS",
       "award_number": "K23 NS114178"
     },
     {
@@ -85,6 +88,10 @@
     {
       "funder_name": "NSF",
       "award_number": "OAC 2417875"
+    },
+    {
+      "funder_name": "NINDS",
+      "award_title": "K12 grant from the Neurosurgery Career Development Award"
     }
   ],
   "resource_type_specific": "iEEG Dataset",
@@ -98,8 +105,7 @@
     ".edf",
     ".json",
     ".md",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "8996fcd44acbef91eeef112899e990d3e6f47878d760b38c2331be4eb7fe3920"
+  "source_hash": "6286115d5e6f4643a0abe8aaf61d7b727e48cb8216f387f750b799163534c69d"
 }
